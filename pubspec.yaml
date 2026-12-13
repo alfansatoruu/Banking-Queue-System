@@ -1,0 +1,30 @@
+name: queue_app
+description: Digital Banking Queue System (UI + logika antrean in-memory).
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Desain referensi memakai font Poppins. Untuk mengaktifkan:
+  # 1. buat folder assets/fonts/ dan taruh file Poppins di dalamnya
+  # 2. hapus tanda # di bawah, lalu aktifkan fontFamily di core/app_theme.dart
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
