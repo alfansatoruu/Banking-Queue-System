@@ -16,5 +16,5 @@ lalu pasang di `lib/core/services.dart`.
 <p align="center">
   <img src="assets/images/Digital-Queue-Management-System-from-Modefin-612x1024.png"
        alt="Preview Sistem antrean digital untuk pelayanan kantor cabang."
-       width="800">
+       width="300">
 </p>
